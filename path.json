@@ -1,0 +1,12 @@
+{
+    "asimuth_angle":{
+            "value":[1,1,1,2,2,2,3,3,3,4,4,4,5,5,5,5],
+            "comment": "Angle values with respect to the vertical axis on the cone center i.e asimuth"
+    },
+
+    "circle_angle":{
+            "value":[1,1,1,2,2,2,3,3,3,4,4,4,5,5,5,5],
+            "comment": "Circle angle with respect to the zero of the cone where asimuth angle was set"
+    }
+
+}
