@@ -43,10 +43,10 @@ class XArmController:
             except AttributeError:
                 pass
 
-        if self.arm.warn_code != 0:
-            self.arm.clean_warn()
-        if self.arm.error_code != 0:
-            self.arm.clean_error()
+            if self.arm.warn_code != 0:
+                self.arm.clean_warn()
+            if self.arm.error_code != 0:
+                self.arm.clean_error()
 
         self.connected = True
         self.arm.motion_enable(enable=True)        # power on servos
